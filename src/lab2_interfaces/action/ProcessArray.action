@@ -1,0 +1,12 @@
+# Goal: вхідний масив та затримка на елемент (мс)
+float64[] data
+int32 delay_ms
+---
+# Result: оброблений масив та кількість елементів
+float64[] processed_data
+uint32 processed_count
+---
+# Feedback: поточний прогрес виконання
+uint32 processed_count
+uint32 total_count
+float32 progress

@@ -1,0 +1,5 @@
+# Запит порожній
+---
+bool success
+uint64 previous_count
+string message
